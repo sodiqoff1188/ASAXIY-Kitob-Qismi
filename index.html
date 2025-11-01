@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asaxiy Header Mockup</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+
+</head>
+
+<header>
+    <div class="header-container">
+
+        <div class="logo">Asaxiy</div>
+
+        <div class="catalog-button-wrapper">
+
+            <a href="#catalog" class="catalog-button">
+                <i class="fa-solid fa-bars"></i> Каталог
+            </a>
+        </div>
+
+
+        <div class="input-button">
+            <input type="text" id="userInput" placeholder="Matn kiriting...">
+            <button>Yuborish</button>
+        </div>
+
+
+            <div class="utility-item">
+                <a href="#"><i class="fa-solid fa-right-left"></i><span>Сравнение</span></a>
+            </div>
+            <div class="utility-item">
+                <a href="#"><i class="fa-solid fa-credit-card"></i><span>Оплатить</span></a>
+            </div>
+            <div class="utility-item">
+                <a href="#"><i class="fa-solid fa-truck"></i><span>Отследить</span></a>
+            </div>
+
+                <div class="utility-item">
+                    <a href="#" id="cart-icon"><i class="fa-solid fa-cart-shopping"></i><span>Корзина</span></a>
+                    <div id="cart-dropdown"
+                        style="display:none; position:absolute; background:#fff; border:1px solid #ccc; padding:10px; width:300px; right:0; top:30px; z-index:100;">
+                        <div id="cart-items"></div>
+                        <div id="cart-summary" style="margin-top:10px;">
+                            <strong>Общая сумма: </strong><span id="total-price">0</span> сум
+                        </div>
+                        <button id="clear-cart" style="margin-top:10px;">Очистить корзину</button>
+                        <button id="buy-now" style="margin-top:10px;">Купить</button>
+                    </div>
+                </div>
+
+
+            <div class="utility-item">
+                <a href="#"><i class="fa-solid fa-heart"></i><span>Избранное</span></a>
+            </div>
+            <div class="utility-item">
+                <a href="#"><i class="fa-solid fa-language"></i><span>O'zbekcha</span></a>
+            </div>
+            <div class="utility-item">
+                <a href="#"><i class="fa-solid fa-user"></i><span>Войти</span></a>
+            </div>
+        </div>
+
+    </div>
+</header>
+
+<body>
+
+    <div class="category-links">
+        <a href="#">Супер цена</a>
+        <a href="#">Кондиционеры</a>
+        <a href="#">Смартфоны</a>
+        <a href="#">Бытовая техника</a>
+        <a href="#">Книги</a>
+        <a href="#">Телевизоры</a>
+        <a href="#">Ноутбуки</a>
+    </div>
+
+
+
+
+    <div class="gloavni">
+        <p>Главная <span style="font-size: 15px ;">>Книги</span></p>
+
+    </div>
+
+    <div class="container">
+        <aside>
+            <h2>Подкатегории</h2>
+            <ul>
+                <li><a href="#">Asaxiy Books kitoblari</a></li>
+                <li><a href="#">Художественная литература</a></li>
+                <li><a href="#">Психология и саморазвитие</a></li>
+                <li><a href="#">Книги про бизнес</a></li>
+                <li><a href="#">Детская литература</a></li>
+                <li><a href="#">Религиозная литература</a></li>
+                <li><a href="#">Книги на русском</a></li>
+                <li><a href="#">Учебная литература</a></li>
+                <li><a href="#">TOP-100 книг бестселлеров</a></li>
+            </ul>
+        </aside>
+
+        <main>
+
+
+            <div class="book-card super-price" data-id="1" data-title="Атом одатлар" data-price="50000">
+                <i class="fa-regular fa-heart favorite-icon" title="Sevimlilarga qoshish" id="kot"></i>
+                <img src="/assets/img1.png" alt="Book 1 Cover" class="imgs">
+                <h3>Джеймс Клир: Атом одатлар</h3>
+                <div class="rating">★★★★☆</div>
+                <p class="price">50 000 сум</p>
+                <p class="installment">6 000 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own" cart-icon title="Savatchaga qoshish"></i>
+            </div>
+
+
+
+
+            <div class="book-card">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="/assets/img2.png" alt="Book 2 Cover" class="imgs">
+                <h3>Абдураззок Гурна: Жаннат</h3>
+                <div class="rating">★★★★☆</div>
+                <p class="price">70 000 сум</p>
+                <p class="installment">8 400 сум x 12 мес</p>
+                <button>Купить в один клик </button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="/assets/img3.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="/assets/img4.png" alt="Book 4 Cover" class="imgs">
+                <h3>"Asaxiy Books йил бестселлерлари 2024"...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">899 000 сум</p>
+                <p class="installment">107 900 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="/assets/img5.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img6.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img7.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="/assets/img8.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img9.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img10.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img11.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img12.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img13.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img14.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img15.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img16.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img17.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img18.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img19.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img20.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img21.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img22.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img23.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img24.png" alt="Book 3 Cover" class="imgs">
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+            <div class="book-card super-price">
+                <i class="fa-regular fa-heart" id="kot"></i>
+                <img src="assets/img25.png" alt="Book 3 Cover" class="imgs">
+                <i class="fa-regular fa-heart"></i>
+                <h3>Маргулан Сейсембой: Уддаласа бўладиган...</h3>
+                <div class="rating">★★★★★</div>
+                <p class="price">80 000 сум</p>
+                <p class="installment">9 600 сум x 12 мес</p>
+                <button>Купить в один клик</button>
+                <i class="fa-solid fa-cart-shopping" id="own"></i>
+            </div>
+
+
+        </main>
+    </div>
+
+
+
+
+
+    </head>
+
+    <body>
+        <footer>
+            <div class="footer-container">
+                <div class="footer-section information">
+                    <h3>Информация</h3>
+                    <ul>
+                        <li><a href="#">Часто задаваемые вопросы</a></li>
+                        <li><a href="#">Новости</a></li>
+
+                        <li><a href="#">Блог</a></li>
+                        <li><a href="#">Наши бренды</a></li>
+                        <li><a href="#">Карьера в Asaxiy</a></li>
+                        <li><a href="#">Оферта для рассрочки</a></li>
+                        <li><a href="#">Публичная оферта</a></li>
+                        <li><a href="#">o нас</a></li>
+                        <li><a href="#">Карта сайта</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section contact-info">
+                    <h3>Для связи</h3>
+                    <p>+998 71 200 01 05</p>
+                    <p><a href="mailto:info@asaxiy.uz">info@asaxiy.uz</a></p>
+                    <p><a href="#">Telegram bot</a></p>
+                    <p>улица Чиланзар 45/2, Ташкент</p>
+                </div>
+
+                <div class="footer-section delivery-store-links">
+                    <h3>Доставка и магазины</h3>
+                    <a href="#">Наши магазины &gt;</a>
+                    <a href="#">Пункты выдачи &gt;</a>
+                    <a href="#">Доставка &gt;</a>
+                </div>
+
+                <div class="footer-section payment-methods">
+                    <h3>Виды оплаты</h3>
+                    <img src="https://via.placeholder.com/50/007bff/FFFFFF?text=Uzum" alt="Uzum">
+                    <img src="https://via.placeholder.com/50/28a745/FFFFFF?text=Payme" alt="Payme">
+                    <img src="https://via.placeholder.com/50/dc3545/FFFFFF?text=Visa" alt="Visa">
+                    <img src="https://via.placeholder.com/50/ffc107/000000?text=MC" alt="Mastercard">
+                    <img src="https://via.placeholder.com/50/17a2b8/FFFFFF?text=Humo" alt="Humo">
+                    <img src="https://via.placeholder.com/50/000000/FFFFFF?text=Uzcard" alt="Uzcard">
+                    <img src="https://via.placeholder.com/50/008000/FFFFFF?text=Xazna" alt="Xazna">
+                </div>
+
+                <div class="footer-section social-links">
+                    <h3>Мы в соц. сетях</h3>
+                    <a href="#" aria-label="Facebook">&#xf082;</a>
+                    <a href="#" aria-label="Instagram">&#xf16d;</a>
+                    <a href="#" aria-label="Telegram">&#xf2c6;</a>
+                    <a href="#" aria-label="Youtube">&#xf167;</a>
+                    <a href="#" aria-label="RSS">&#xf09e;</a>
+                </div>
+            </div>
+
+            <div class="copyright">
+                2015 - 2025 Интернет-магазин asaxiy.uz: Бытовая техника и др. Доставка товаров осуществляется во все
+                регионы. Все права защищены.
+            </div>
+        </footer>
+        <script src="app.js"></script>
+    </body>
+
+</html>
